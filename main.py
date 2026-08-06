@@ -27,7 +27,7 @@ s3 = boto3.client(
 
 s3.put_object(
     Bucket='demo-bucket-55-56',
-    Key='customer_github.csv',
+    Key='customer_git.csv',
     Body=csv_buffer.getvalue()
 )
 
